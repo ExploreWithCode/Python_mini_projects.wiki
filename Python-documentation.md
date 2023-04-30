@@ -1,30 +1,28 @@
-
+# 
 ## How to write effective code
-
+### 1
 TURN THIS:
 `print("There was a man named " + character_name + ".")`
 INTO THIS:
 `print(f"There was a man named {character_name}.")`
-
-TURN THIS:
-
+### 2
+TURN THIS:<br>
 `inp = input()`<br>
-`if inp == "a": #1`<br>
-`    print(a)`<br>
-`elif inp == "A": #1`<br>
-`    print(A)`<br>
-
-INTO THIS:
-
+`if inp == "a":`<br>
+`    print(1)`<br>
+`elif inp == "A":`<br>
+`    print(1)`<br>
+### 3
+INTO THIS:<br>
 `inp = input()`<br>
 `if inp == "a" or inp == "A": #1`<br>
-    `print(a)`<br>
-
+`    print(1)`<br>
+### 4
 TURN THIS:
 `a, A = 1, 1`
 INTO THIS:
 `a = A = 1`
-
+### 5
 TURN THIS:
 `i = i + 1`
 INTO THIS:
