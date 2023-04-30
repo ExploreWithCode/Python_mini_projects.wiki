@@ -34,6 +34,7 @@ TURN THIS:<br>
 INTO THIS:<br>
 `message = ["Veritas", "means \"truth\"."]`<br>
 `print(f"\n{message[0]} {message[1]}")`<br>
+#### 7
 TURN THIS:<br>
 `accepted_1 = "cage"`<br>
 `accepted_2 = "dragon"`<br>
